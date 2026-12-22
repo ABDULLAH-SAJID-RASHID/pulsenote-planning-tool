@@ -1,0 +1,9 @@
+@page{margin:12mm}
+nav,header,#status,.bg-trace,#print{display:none !important}
+body{background:#fff;font-size:10.5pt;line-height:1.35}
+.page{margin:0;padding:0}
+main section{display:none !important;border:0;padding:0;max-width:none}
+main #summary{display:block !important}
+#report{columns:2}
+#report div{break-inside:avoid}
+h1,h2{color:#1F3BD6}

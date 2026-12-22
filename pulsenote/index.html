@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PulseNote planner</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/background.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<div class="bg-trace" aria-hidden="true"></div>
+<nav aria-label="Sections">
+  <strong class="brand">PulseNote</strong>
+  <a href="#ideas">Ideas</a>
+  <a href="#scores">Scores</a>
+  <a href="#stages">Stages</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#summary">Summary</a>
+</nav>
+<div class="page">
+  <header>
+    <label>Product <select id="product"></select></label>
+    <div>
+      <button id="motion" type="button"></button>
+      <button id="reset" type="button">Reset Demo Data</button>
+      <button id="export" type="button">Export JSON</button>
+    </div>
+    <div class="header-trace" aria-hidden="true"></div>
+  </header>
+  <p id="status" role="status"></p>
+  <main>
+    <section id="ideas"><h1>Idea board</h1>
+      <form id="idea-form">
+        <input id="idea-name" required maxlength="60" placeholder="Idea name" aria-label="Idea name">
+        <textarea id="idea-desc" maxlength="240" placeholder="What does it do, and for whom?" aria-label="Description"></textarea>
+        <button id="idea-save">Add idea</button>
+        <button id="idea-cancel" type="button" hidden>Cancel</button>
+      </form>
+      <div id="idea-list"></div>
+    </section>
+    <section id="scores"><h1>Weighted scorecard</h1>
+      <ol id="ranking"></ol>
+      <p id="robustness"></p>
+      <h2>Criteria and weights</h2>
+      <div id="criteria"></div>
+      <p id="weight-total"></p>
+      <button id="add-criterion" type="button">Add criterion</button>
+      <h2>Scores from 1 (weak) to 5 (strong)</h2>
+      <div class="scroll"><table id="score-table"></table></div>
+    </section>
+    <section id="stages"><h1>Stage tracker</h1>
+      <div id="pulse"></div>
+      <p id="stage-status" role="status"></p>
+      <p>Choose Go to unlock the next stage.</p>
+      <ol id="gates"></ol>
+    </section>
+    <section id="pricing"><h1>Pricing</h1>
+      <div id="inputs"></div>
+      <div id="results" aria-live="polite"></div>
+      <p id="compare"></p>
+      <p id="channel-note"></p>
+      <h2>Break-even chart</h2>
+      <div id="chart"></div>
+      <p class="legend"><span style="--c:#1F3BD6">Revenue</span><span style="--c:#FF5A1F">Total cost</span><span style="--c:#101A4A">Fixed cost</span><span style="--c:#C4005A">Variable cost</span></p>
+      <h2>Pricing factors considered</h2>
+      <div id="factors"></div>
+    </section>
+    <section id="summary"><h1>One-page summary</h1>
+      <button id="print" type="button">Print or save as PDF</button>
+      <div id="report"></div>
+    </section>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/scorecard.js"></script>
+<script src="js/ideas.js"></script>
+<script src="js/stages.js"></script>
+<script src="js/pricing.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/pricing-view.js"></script>
+<script src="js/summary.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

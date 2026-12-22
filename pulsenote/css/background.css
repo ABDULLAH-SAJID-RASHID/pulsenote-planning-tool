@@ -1,0 +1,6 @@
+.bg-trace,.header-trace{position:absolute;left:0;width:calc(100% + 480px);height:120px;pointer-events:none;background-repeat:repeat-x;animation:drift 12s linear infinite}
+.bg-trace{position:fixed;top:62%;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='120' fill='none'%3E%3Cpath d='M0 60H150l15-12 15 12h20l15-50 20 95 16-45h60l20-18 20 18H480' stroke='%231F3BD6' stroke-width='3'/%3E%3Ccircle cx='235' cy='105' r='6' fill='%23FF5A1F'/%3E%3C/svg%3E")}
+.header-trace{bottom:-20px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='120' fill='none'%3E%3Cpath d='M0 60H150l15-12 15 12h20l15-50 20 95 16-45h60l20-18 20 18H480' stroke='%23D7F205' stroke-width='4'/%3E%3Ccircle cx='235' cy='105' r='6' fill='%23FF5A1F'/%3E%3C/svg%3E")}
+@keyframes drift{to{transform:translateX(-480px)}}
+body{overflow-x:hidden}
+body.paused .bg-trace,body.paused .header-trace{animation-play-state:paused}
